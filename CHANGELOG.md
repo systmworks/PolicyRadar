@@ -2,6 +2,11 @@
 
 # Changelog
 
+## [1.1] - 2026-08-26
+
+Fixed Favorites sometimes showing duplicate-titled settings identically, and a misleading "no
+favorites" message when a search just didn't match any of them.
+
 ## [1.0] - 2026-08-25
 
 Initial public release.
