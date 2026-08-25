@@ -20,8 +20,10 @@ failing silently.
 
 ## What it does
 
-Entirely read-only — the app never writes to the registry and never needs admin rights. Six
-tabs:
+> [!NOTE]
+> Entirely read-only — the app never writes to the registry and never needs admin rights.
+
+Six tabs:
 
 - **Search** by keyword across Group Policy, Intune (Settings Catalog), and CSP settings, with
   filters for title/description/registry, facet chips (source, scope, baseline recommendation,
@@ -31,16 +33,18 @@ tabs:
 - **Favorites** — star a setting to pin it to its own tab.
 - **Security Baselines** — three sub-tabs (Win11, Office, Edge) checking this machine's live
   registry against Microsoft's published security baselines, with expected-vs-actual detail on
-  every non-compliant row, exportable CSV/HTML compliance reports, and reviewable `.reg`
-  remediation files you apply yourself — each paired with a rollback file that restores exactly
-  what those locations held beforehand.
+  every non-compliant row.
 - **TLS Hardening** — check this machine against a TLS 1.3 / Perfect Forward Secrecy hardening
   standard: 67 machine-wide values covering SCHANNEL protocols, cipher suites, hashes and key
-  exchange, plus the .NET, WinHTTP and WinINet clients. Same CSV/HTML reports and reviewable
-  `.reg` files as the baselines.
+  exchange, plus the .NET, WinHTTP and WinINet clients.
 - **This Device** — sweep every setting the app knows about and list what's actually configured
-  on this machine right now, without `gpresult` or admin rights. Export it as CSV or HTML, or
-  save a JSON snapshot and diff two snapshots to see what changed.
+  on this machine right now, without `gpresult` or admin rights. Save a JSON snapshot and diff
+  two snapshots to see what changed.
+
+Every Security Baselines / TLS Hardening / This Device scan can be exported as a CSV or a
+self-contained HTML report. Security Baselines and TLS Hardening can also generate reviewable
+`.reg` remediation files you apply yourself — each paired with a rollback file that restores
+exactly what those locations held beforehand.
 
 Plus a Copy menu on the detail pane (registry path, PowerShell, `reg query`, Markdown), File →
 Export/Import to move your favorites/theme/layout to another machine, a View menu for
@@ -49,11 +53,10 @@ baseline data versions, and this device's Intune enrollment status.
 
 ## What it indexes
 
-- **6,992 ADMX policies** from the Windows 25H2 template set, plus Office, Edge, and Security
-  Compliance Toolkit templates layered on top
-- **4,591 configurable CSP settings** from Microsoft's published DDF v2 XML, mapped back to the
-  equivalent Group Policy setting where one exists
-- **Intune/Settings Catalog friendly names**, sourced from Microsoft's own published export
+- **6,992 Group Policy (ADMX) settings**
+- **4,591 configurable CSP settings**, mapped back to the equivalent Group Policy setting where
+  one exists
+- **Intune/Settings Catalog friendly names**, for the settings that have one
 - **Three security baselines** (Windows 11, Microsoft 365 Apps for Enterprise, Microsoft Edge)
   plus a TLS 1.3 / Perfect Forward Secrecy hardening profile
 

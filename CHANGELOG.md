@@ -4,12 +4,9 @@ User-facing changes only — trimmed from the full development changelog. Versio
 visible effect for someone running the EXE (internal refactors, build tooling, repo
 housekeeping) are omitted.
 
-## [0.37] - 2026-08-25
+## [1.0] - 2026-08-25
 
-- **Renamed from FindThatSetting to PolicyRadar.** New icon, new animated startup splash, new
-  About screen. Settings, theme, window layout and favorites reset once on upgrade from a
-  FindThatSetting build (they now live under `%APPDATA%\PolicyRadar` instead of
-  `%APPDATA%\FindThatSetting`).
+Initial public release.
 
 ## [0.36] - 2026-08-25
 
