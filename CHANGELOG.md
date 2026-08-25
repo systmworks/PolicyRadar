@@ -1,9 +1,5 @@
 # Changelog
 
-User-facing changes only — trimmed from the full development changelog. Versions with no
-visible effect for someone running the EXE (internal refactors, build tooling, repo
-housekeeping) are omitted.
-
 ## [1.0] - 2026-08-25
 
 Initial public release.
