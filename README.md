@@ -1,3 +1,5 @@
+<p align="center"><a href="https://buymeacoffee.com/systmworks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Buy me a coffee"></a></p>
+
 <img src="icon.png" width="64" height="64" align="left" alt="" />
 
 # PolicyRadar
@@ -7,6 +9,13 @@ place: its Group Policy (ADMX/GPO) name, its Intune/Settings Catalog name, the r
 key(s) it controls, and what the local machine is currently configured to.
 
 <br clear="left" />
+
+## Quick Links
+
+| ![Page](https://img.shields.io/badge/Page-316dca?style=flat-square) | ![Description](https://img.shields.io/badge/Description-316dca?style=flat-square) |
+|------|-------------|
+| [Changelog](CHANGELOG.md) | Release history |
+| [Screenshots](SCREENSHOTS.md) | App screenshots, tab by tab |
 
 ## Download
 
@@ -72,3 +81,7 @@ several Microsoft-published sources; full attribution and license details for ea
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for what's changed release to release.
+
+---
+
+**Sharing & responsibility** - Built for the community, shared with good intentions. Use at your own risk. The author accepts no responsibility for any outcomes resulting from the use of these files. Always verify registry paths and values, and test in a safe environment first. If you find an issue or have a suggestion, contributions are welcome.

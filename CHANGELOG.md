@@ -1,3 +1,5 @@
+<p align="center"><a href="https://buymeacoffee.com/systmworks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="45" alt="Buy me a coffee"></a></p>
+
 # Changelog
 
 ## [1.0] - 2026-08-25
@@ -103,3 +105,7 @@ The first three weeks of releases, condensed:
   handling, signed/unsigned registry value display) found by testing against a real
   baseline-applied machine — see the full development changelog in the private repo for the
   forensic detail behind each one.
+
+---
+
+**Sharing & responsibility** - Built for the community, shared with good intentions. Use at your own risk. The author accepts no responsibility for any outcomes resulting from the use of these files. Always verify registry paths and values, and test in a safe environment first. If you find an issue or have a suggestion, contributions are welcome.
